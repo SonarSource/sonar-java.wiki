@@ -20,3 +20,8 @@ Read `images/README.txt` for more information.
 ```
 cat sonar-java.wiki/images/README.txt
 ```
+
+# PR Review
+
+It's possible to push branch on `sonar-java.wiki` and ask someone to review and merge it to master using the git
+command line. But it's not possible to review a PR related to the wiki on the github website.
