@@ -69,3 +69,19 @@ Meta-annotations at a given level have lower priority than when directly annotat
 ## Supported annotations
 The exact list of supported annotations is not fixed, the best way to have reliable information is to check the code itself: [JSymbolMetadataNullabilityHelper.java#L67](https://github.com/SonarSource/sonar-java/blob/master/java-frontend/src/main/java/org/sonar/java/model/JSymbolMetadataNullabilityHelper.java#L67).
 Every annotation is then assigned a list of Levels (where can you put this annotation?) and a list of Targets (what element will be null when this annotation is used).
+
+# Rules used nullability annotations
+Different rules have different requirements when considering the nullability value of an element. The following table summarizes the different Level supported in the rules relying on nullability annotations.
+
+| Rule | Level | Ignore meta-annotation | Notes |
+|------|-------|------------------------|-------|
+|  S2789 NullShouldNotBeUsedWithOptionalCheck    |  VARIABLE     | true |   Reporting only when directly annotated makes sense from both the implementation (reports on the annotation) and the logic of the rule (should not report any method returning Optional in a package annotated Nullable. In any case, we will still report an issue if it explicitly returns null.    |
+|  S2638 ChangeMethodContractCheck    |   PACKAGE    |    false                    |       |
+|  S4682 PrimitivesMarkedNullableCheck    |   VARIABLE    |    true                    |  We want to report an issue only when the element is directly annotated.    |
+|   S2637 NonNullSetToNullCheck   |    PACKAGE   |         false               |       |
+|  S4454 EqualsParametersMarkedNonNullCheck    |   VARIABLE    |       false                 |       |
+|  S2447 BooleanMethodReturnCheck    |    PACKAGE   |         false               |  We use annotations mainly to kill the noise.     |
+|  S1168 ReturnEmptyArrayNotNullCheck    |   PACKAGE    |      false                  |   Same as S2447.    |
+|  S4449 ParameterNullnessCheck (SE)    |   PACKAGE    |     false                   |       |
+|  S2259 NullDereferenceCheck (SE)    |   PACKAGE    |        false                |       |
+|  Exploded Graph Walker    |    PACKAGE       |       false                 | The Exploded graph walker is not a rule, but is used during symbolic execution to get the nullability value of elements. |
