@@ -3,6 +3,7 @@
 [[images/man-fails-to-understand.png]]
 
 * [[Regex Checks]]
+* [[Nullability annotation support]]
 
 # How to contribute to this wiki
 
