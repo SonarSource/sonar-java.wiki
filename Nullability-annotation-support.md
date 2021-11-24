@@ -25,10 +25,10 @@ The element is never null. It can therefore be safely dereferenced and does not 
 * Strong Nullable
 
 An element which nullability can not be statically determined, it should always be checked for null.
-Typical example: Null Dereference Check. A method strongly nullable should always be checked for null.
+Typical example: Null Dereference Check. Return values of a strongly nullable method should always be checked for null.
 * Weak Nullable
 
-An element that can be null or not depending on the context. A user should therefore themself determine if a null value is acceptable and if he should check it for null.
+An element that can be null or not depending on the context. Therefore, developers should themselves determine if a null value is acceptable or if it should be checked.
 The notion of weak nullable is not directly needed in our rules, only though nullable.
 * Nullable
 
