@@ -35,20 +35,12 @@ The notion of weak nullable is not directly needed in our rules, only though nul
 Combination of Weak and Strong Nullable. Everything that could be null at one point.
 
 ## Nullability Level
-This represents the different places where an annotation can be found.
-* Variable
+This represents the different locations where an annotation can be found.
 
-When the parameter, field or local variable is directly annotated.
-
-* Method
-
-When the method return value is directly annotated.
-* Class
-
-Applies to the whole class.
-* Package
-
-Package level annotation. The nullability value of this annotation will apply to the whole package
+* **Variable**: When a parameter, field or local variable is directly annotated.
+* **Method**: When a method bears an annotation that applies to its parameters or return value.
+* **Class**: When a class bears an annotation that applies to its fields and methods.
+* **Package**: When a class bears an annotation that applies to its classes.
 
 ## Nullability Target
 We have seen previously that the nullability value targets multiple elements: 
