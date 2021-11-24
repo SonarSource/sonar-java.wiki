@@ -34,13 +34,14 @@ The notion of weak nullable is not directly needed in our rules, only though nul
 
 Combination of Weak and Strong Nullable. Everything that could be null at one point.
 
-## Nullability Level
+<h2 id="nullability-level">Nullability Level</h2>
 This represents the different locations where an annotation can be found.
 
 * **Variable**: When an argument, field or local variable is directly annotated.
 * **Method**: When a method bears an annotation that applies to its arguments or return value.
 * **Class**: When a class bears an annotation that applies to its fields and methods.
 * **Package**: When a class bears an annotation that applies to its classes.
+
 
 ## Nullability Target
 This represents the different elements that can be affected by an annotation.
@@ -56,7 +57,8 @@ Please note that a given annotation can target only some of these elements.
 When an annotation is itself annotated with a nullability annotation, we call this a meta-annotation. 
 
 ## Priority
-The different levels represents also the priority, from variable to package. For example, something annotated `@Nonnull` at package level but is directly annotated with `@Nullable` will be nullable.
+The <a href="#nullability-level">nullability levels</a> are listed by decreasing order of priority.
+For example, an element in a package annotated `@Nonnull` but that is directly annotated with `@Nullable` will be nullable.
 Meta-annotations at a given level have lower priority than when directly annotated, but the priority of level still applies.
 
 ## Supported annotations
