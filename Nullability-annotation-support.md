@@ -37,19 +37,20 @@ Combination of Weak and Strong Nullable. Everything that could be null at one po
 ## Nullability Level
 This represents the different locations where an annotation can be found.
 
-* **Variable**: When a parameter, field or local variable is directly annotated.
-* **Method**: When a method bears an annotation that applies to its parameters or return value.
+* **Variable**: When an argument, field or local variable is directly annotated.
+* **Method**: When a method bears an annotation that applies to its arguments or return value.
 * **Class**: When a class bears an annotation that applies to its fields and methods.
 * **Package**: When a class bears an annotation that applies to its classes.
 
 ## Nullability Target
-We have seen previously that the nullability value targets multiple elements: 
+This represents the different elements that can be affected by an annotation.
+We provide nullability information for the following elements:
 * argument
 * field
-* return value of a method
 * local variable
+* return value of a method
 
-A given annotation can target only some of these elements.
+Please note that a given annotation can target only some of these elements.
 
 ## Meta annotations
 When an annotation is itself annotated with a nullability annotation, we call this a meta-annotation. 
