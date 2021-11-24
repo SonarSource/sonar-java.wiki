@@ -62,11 +62,12 @@ For example, an element in a package annotated `@Nonnull` but that is directly a
 Meta-annotations at a given level have lower priority than when directly annotated, but the priority of level still applies.
 
 ## Supported annotations
-The exact list of supported annotations is not fixed, the best way to have reliable information is to check the code itself: [JSymbolMetadataNullabilityHelper.java#L67](https://github.com/SonarSource/sonar-java/blob/master/java-frontend/src/main/java/org/sonar/java/model/JSymbolMetadataNullabilityHelper.java#L67).
-Every annotation is then assigned a list of Levels (where can you put this annotation?) and a list of Targets (what element will be null when this annotation is used).
+The exact list of supported annotations is not written in stone, the best way to have reliable information is to check the code itself: [JSymbolMetadataNullabilityHelper.java#L67](https://github.com/SonarSource/sonar-java/blob/master/java-frontend/src/main/java/org/sonar/java/model/JSymbolMetadataNullabilityHelper.java#L67).
+Every annotation is then assigned a list of Levels (where can you put this annotation) and a list of Targets (what element will be affected when this annotation is used).
 
 # Rules used nullability annotations
-Different rules have different requirements when considering the nullability value of an element. The following table summarizes the different Level supported in the rules relying on nullability annotations.
+Different rules have different requirements when considering the nullability value of an element.
+The following table summarizes the different levels supported in the rules relying on nullability annotations.
 
 | Rule | Level | Ignore meta-annotation | Notes |
 |------|-------|------------------------|-------|
