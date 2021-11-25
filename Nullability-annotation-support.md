@@ -65,6 +65,12 @@ Meta-annotations at a given level have lower priority than when directly annotat
 The exact list of supported annotations is not written in stone, the best way to have reliable information is to check the code itself: [JSymbolMetadataNullabilityHelper.java#L67](https://github.com/SonarSource/sonar-java/blob/master/java-frontend/src/main/java/org/sonar/java/model/JSymbolMetadataNullabilityHelper.java#L67).
 Every annotation is then assigned a list of Levels (where can you put this annotation) and a list of Targets (what element will be affected when this annotation is used).
 
+### Specific case of "@javax.annotation.Nonnull"
+`@javax.annotation.Nonnull` has a different meaning depending on the arguments:
+* **Non-null** with no arguments or `when=ALWAYS`
+* **Strong nullable** with `when=NEVER`
+* **Nullable** with `when=UNKNOWN` or ``when=MAYBE`
+
 # Rules used nullability annotations
 Different rules have different requirements when considering the nullability value of an element.
 The following table summarizes the different levels supported in the rules relying on nullability annotations.
