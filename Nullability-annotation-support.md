@@ -18,7 +18,7 @@ _Disclaimer: This document does not aim to show how things should work or the be
 
 # Main notions
 ## Nullability Type
-In the context of the analyzer, we will use 3 different notions, representing the nullability value of an element (argument, field, return value of a method, local variable).
+In the context of the analyzer, we will use 4 different notions, representing the nullability value of an element (argument, field, return value of a method, local variable).
 * Non-null
 
 The element is never null. It can therefore be safely dereferenced and does not need to be checked for null.
@@ -51,7 +51,7 @@ We provide nullability information for the following elements:
 * local variable
 * return value of a method
 
-Please note that a given annotation can target only some of these elements.
+Note that a given annotation can target only a subset of these elements.
 
 ## Meta annotations
 When an annotation is itself annotated with a nullability annotation, we call this a meta-annotation. 
@@ -69,9 +69,9 @@ Every annotation is then assigned a list of Levels (where can you put this annot
 `@javax.annotation.Nonnull` has a different meaning depending on the arguments:
 * **Non-null** with no arguments or `when=ALWAYS`
 * **Strong nullable** with `when=NEVER`
-* **Nullable** with `when=UNKNOWN` or ``when=MAYBE`
+* **Nullable** with `when=UNKNOWN` or `when=MAYBE`
 
-# Rules used nullability annotations
+# Rules using nullability annotations
 Different rules have different requirements when considering the nullability value of an element.
 The following table summarizes the different levels supported in the rules relying on nullability annotations.
 
