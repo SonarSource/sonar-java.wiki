@@ -15,7 +15,7 @@ More precisely, the size is equal to 0.005% of the maximum memory (available tho
 
 The dynamic computation of the batch size is on the safe side, as we have empirically identified that the performance benefits are already observable, without taking any risk on the memory side, when the size is relatively small. In certain situations, you may want to manually set the batch size value.
 You can do this by using the property `sonar.java.experimental.batchModeSizeInKB`.
-Note that the perfect value depends on the project and the ecosystem setup, bigger batch size will not necessarily increase the performance and can even slow things down if the memory is limited.
+Note that the perfect value depends on the project and the ecosystem setup, bigger batch size will not necessarily increase the performance and can even slow things down if the memory is a limiting factor.
 
 ### Special values
 When set to `-1`, the parsing will be done in a single batch, whatever the memory or size of the project. This value is only meant to be used internally and should not be used.
@@ -28,7 +28,7 @@ In certain situation, you may want to not run the analysis in batch.
 You can do this by setting the property `sonar.java.fileByFile=true`.
 
 ## Analysis difference from batch mode
-Except from memory/speed, batch and file by file mode should yield the same analysis results. Still, we have identified a small difference when the project is misconfigured (dependencies missing, source files not compiled, properties missing, ...).
+Except for memory/speed, batch and file by file mode should yield the same analysis results. Still, we have identified a small difference when the project is misconfigured (dependencies missing, source files not compiled, properties missing, ...).
 
 # Technical motivations
 The main benefit of batch mode is to avoid computing again and again the semantic of dependencies. It means that the bigger the project, the bigger the possible performance gain, especially if it contains many dependencies.
