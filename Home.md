@@ -2,6 +2,7 @@
 
 [[images/man-fails-to-understand.png]]
 
+* [[Batch mode]]
 * [[Regex Checks]]
 * [[Nullability annotation support]]
 
