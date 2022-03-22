@@ -28,7 +28,7 @@ In certain situation, you may want to not run the analysis in batch.
 You can do this by setting the property `sonar.java.fileByFile=true`.
 
 ## Analysis difference from batch mode
-Except for memory/speed, batch and file by file mode should yield the same analysis results. Still, we have identified a small difference when the project is misconfigured (dependencies missing, source files not compiled, properties missing, ...).
+Except for memory/speed, batch and file by file mode should yield the same analysis results. Still, we have identified a small difference when the project is misconfigured (dependencies missing, source files not compiled, properties missing, ...). If you face differences, you should verify your configuration (check analysis logs for "Unresolved" types), 
 
 # Technical motivations
 The main benefit of batch mode is to avoid computing again and again the semantic of dependencies. It means that the bigger the project, the bigger the possible performance gain, especially if it contains many dependencies.
