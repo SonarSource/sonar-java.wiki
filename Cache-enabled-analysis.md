@@ -27,21 +27,27 @@ Given a source file set of 1 file `Domain.java`, and 2 checks `FirstCheck` and `
 For the sake of simplicity, let's assume these checks also implemnent `EndOfAnalysisCheck`
 
 On a happy path, all checks sucessfully scan without parsing and there is no need to (parse and) scan the file.
-
-
+```
++-------------------------------------------------------------------+
 |             |     scanWithoutParsing   |          scan            |
 |             |--------------------------|--------------------------|
 |             | FirstCheck | SecondCheck | FirstCheck | SecondCheck |
-| Domain.java | :check:    |   :check:   |  -         | -           |
+|-------------|------------|-------------|------------|-------------|
+| Domain.java |   success  |   success   |     -      |      -      |
++-------------------------------------------------------------------+
+```
 
 In the case where one the checks fails to scan without parsing, then the file will be (parsed and) scanned with its tree.
 This change in behavior implies that rule developers must beware of potential double reporting of issues.
-
-
+```
++-------------------------------------------------------------------+
 |             |     scanWithoutParsing   |          scan            |
 |             |--------------------------|--------------------------|
 |             | FirstCheck | SecondCheck | FirstCheck | SecondCheck |
-| Domain.java | :fail:     |   :check:   |   :check:  |   :check:   |
+|-------------|------------|-------------|------------|-------------|
+| Domain.java |    fail    |   success   |    run     |     run     |
++-------------------------------------------------------------------+
+```
 
 
 ### Use of the caches
