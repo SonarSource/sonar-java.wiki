@@ -2,7 +2,7 @@
 
 ## Introduction
 
-SQ 9.5 introduces the cache API that enables analyzers to store and read information between analyses.
+SQ 9.4 introduces the cache API that enables analyzers to store and read information between analyses.
 This API has been wrapped in the sonar-java analyzer to allow internal checks and custom plugins to leverage this by adding an extra point to the integration.
 
 ## Adding cache support to my check
@@ -28,21 +28,21 @@ For the sake of simplicity, let's assume these checks also implemnent `EndOfAnal
 
 On a happy path, all checks sucessfully scan without parsing and there is no need to (parse and) scan the file.
 
-            |     scanWithoutParsing   |          scan            |
-            |--------------------------|--------------------------|
-            | FirstCheck | SecondCheck | FirstCheck | SecondCheck |
-------------|------------|-------------|------------|-------------|
-Domain.java | :check:    |   :check:   |  -         | -           |
+|             |     scanWithoutParsing   |          scan            |
+|             |--------------------------|--------------------------|
+|             | FirstCheck | SecondCheck | FirstCheck | SecondCheck |
+|-------------|------------|-------------|------------|-------------|
+| Domain.java | :check:    |   :check:   |  -         | -           |
 
 In the case where one the checks fails to scan without parsing, then the file will be (parsed and) scanned with its tree.
 This change in behavior implies that rule developers must beware of potential double reporting of issues.
 
 
-            |     scanWithoutParsing   |          scan            |
-            |--------------------------|--------------------------|
-            | FirstCheck | SecondCheck | FirstCheck | SecondCheck |
-------------|------------|-------------|------------|-------------|
-Domain.java | :fail:     |   :check:   |   :check:  |   :check:   |
+|             |     scanWithoutParsing   |          scan            |
+|             |--------------------------|--------------------------|
+|             | FirstCheck | SecondCheck | FirstCheck | SecondCheck |
+|-------------|------------|-------------|------------|-------------|
+| Domain.java | :fail:     |   :check:   |   :check:  |   :check:   |
 
 
 ### Use of the caches
