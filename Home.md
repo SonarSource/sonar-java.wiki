@@ -2,9 +2,25 @@
 
 [[images/man-fails-to-understand.png]]
 
+## Chapters
+
+### Analysis Modes
+
 * [[Batch mode]]
+* [[Cache enabled analysis]]
+
+### Regular Expressions
+
+* [[Checking satisfiability of regular expressions]]
 * [[Regex Checks]]
+
+### Advanced Java Concepts
+
 * [[Nullability annotation support]]
+
+### Parsing
+
+* [[ECJ based parsing]]
 
 # How to contribute to this wiki
 
