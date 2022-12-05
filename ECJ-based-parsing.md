@@ -29,5 +29,19 @@ From September 20th until December 7th, we wait for the official support for Jav
 
 TODO
 
+## Support not yet released but already part of jdt-core code?
+
+https://github.com/eclipse-jdt/eclipse.jdt.core
+
+### Building JDT locally
+
+https://github.com/eclipse-platform/eclipse.platform.releng.aggregator
+
+### Extracting SNAPSHOT dependencies in a local repository
+
+https://github.com/SonarSource/sonar-java/pull/4218/files#diff-3649cadce0b6dd72ff25b246973c78c782991b6922cc1ec6e626566cccfe79ad
+
+### Updating JParser, adding tests etc.
+
 
 
