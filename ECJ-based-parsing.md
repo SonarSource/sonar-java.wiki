@@ -41,6 +41,86 @@ https://github.com/eclipse-platform/eclipse.platform.releng.aggregator
 
 https://github.com/SonarSource/sonar-java/pull/4218/files#diff-3649cadce0b6dd72ff25b246973c78c782991b6922cc1ec6e626566cccfe79ad
 
+```
+libs
+└── org
+    └── eclipse
+        ├── eclipse-platform-parent
+        │   └── 4.26.0-SNAPSHOT
+        │       └── eclipse-platform-parent-4.26.0-SNAPSHOT.pom
+        ├── jdt
+        │   ├── eclipse.jdt.core
+        │   │   └── 4.26.0-SNAPSHOT
+        │   │       └── eclipse.jdt.core-4.26.0-SNAPSHOT.pom
+        │   └── org.eclipse.jdt.core
+        │       └── 3.32.0-SNAPSHOT
+        │           ├── org.eclipse.jdt.core-3.32.0-SNAPSHOT-antadapter.jar
+        │           ├── org.eclipse.jdt.core-3.32.0-SNAPSHOT-batch-compiler.jar
+        │           ├── org.eclipse.jdt.core-3.32.0-SNAPSHOT-batch-compiler-src.jar
+        │           ├── org.eclipse.jdt.core-3.32.0-SNAPSHOT.jar
+        │           ├── org.eclipse.jdt.core-3.32.0-SNAPSHOT.pom
+        │           └── org.eclipse.jdt.core-3.32.0-SNAPSHOT-sources.jar
+        └── platform
+            ├── eclipse.platform
+            │   └── 4.26.0-SNAPSHOT
+            │       └── eclipse.platform-4.26.0-SNAPSHOT.pom
+            ├── eclipse.platform.resources
+            │   └── 4.26.0-SNAPSHOT
+            │       └── eclipse.platform.resources-4.26.0-SNAPSHOT.pom
+            ├── eclipse.platform.runtime
+            │   └── 4.26.0-SNAPSHOT
+            │       └── eclipse.platform.runtime-4.26.0-SNAPSHOT.pom
+            ├── eclipse.platform.text
+            │   └── 4.26.0-SNAPSHOT
+            │       └── eclipse.platform.text-4.26.0-SNAPSHOT.pom
+            ├── org.eclipse.core.contenttype
+            │   └── 3.8.200-SNAPSHOT
+            │       ├── org.eclipse.core.contenttype-3.8.200-SNAPSHOT.jar
+            │       ├── org.eclipse.core.contenttype-3.8.200-SNAPSHOT.pom
+            │       └── org.eclipse.core.contenttype-3.8.200-SNAPSHOT-sources.jar
+            ├── org.eclipse.core.jobs
+            │   └── 3.13.200-SNAPSHOT
+            │       ├── org.eclipse.core.jobs-3.13.200-SNAPSHOT.jar
+            │       ├── org.eclipse.core.jobs-3.13.200-SNAPSHOT.pom
+            │       └── org.eclipse.core.jobs-3.13.200-SNAPSHOT-sources.jar
+            ├── org.eclipse.core.resources
+            │   └── 3.18.100-SNAPSHOT
+            │       ├── org.eclipse.core.resources-3.18.100-SNAPSHOT.jar
+            │       ├── org.eclipse.core.resources-3.18.100-SNAPSHOT.pom
+            │       └── org.eclipse.core.resources-3.18.100-SNAPSHOT-sources.jar
+            ├── org.eclipse.core.runtime
+            │   └── 3.26.100-SNAPSHOT
+            │       ├── org.eclipse.core.runtime-3.26.100-SNAPSHOT.jar
+            │       ├── org.eclipse.core.runtime-3.26.100-SNAPSHOT.pom
+            │       └── org.eclipse.core.runtime-3.26.100-SNAPSHOT-sources.jar
+            ├── org.eclipse.equinox.common
+            │   └── 3.16.200
+            │       ├── org.eclipse.equinox.common-3.16.200.jar
+            │       ├── org.eclipse.equinox.common-3.16.200.pom
+            │       └── org.eclipse.equinox.common-3.16.200-sources.jar
+            ├── org.eclipse.equinox.preferences
+            │   └── 3.10.100
+            │       ├── org.eclipse.equinox.preferences-3.10.100.jar
+            │       ├── org.eclipse.equinox.preferences-3.10.100.pom
+            │       └── org.eclipse.equinox.preferences-3.10.100-sources.jar
+            ├── org.eclipse.osgi
+            │   └── 3.18.100
+            │       ├── org.eclipse.osgi-3.18.100.jar
+            │       ├── org.eclipse.osgi-3.18.100.pom
+            │       └── org.eclipse.osgi-3.18.100-sources.jar
+            ├── org.eclipse.text
+            │   └── 3.12.300-SNAPSHOT
+            │       ├── org.eclipse.text-3.12.300-SNAPSHOT.jar
+            │       ├── org.eclipse.text-3.12.300-SNAPSHOT.pom
+            │       └── org.eclipse.text-3.12.300-SNAPSHOT-sources.jar
+            ├── resources-bundles
+            │   └── 4.26.0-SNAPSHOT
+            │       └── resources-bundles-4.26.0-SNAPSHOT.pom
+            └── runtime-bundles
+                └── 4.26.0-SNAPSHOT
+                    └── runtime-bundles-4.26.0-SNAPSHOT.pom
+```
+
 ### Updating JParser, adding tests etc.
 
 
